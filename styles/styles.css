@@ -1,0 +1,27 @@
+body {
+    background: #f6f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.fixed-height {
+    height: 520px;           
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.table-area {
+    flex: 1;                 
+    overflow-y: auto;        
+    overflow-x: hidden;
+}
+
+.inner-pagination {
+    background: white;
+    padding: 10px 0;
+    border-top: 1px solid #ddd;
+    flex-shrink: 0;        
+}
+
+.navbar { background: #343a40 !important; }
+.navbar .nav-link { color: #fff !important; }
